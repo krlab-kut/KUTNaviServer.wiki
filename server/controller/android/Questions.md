@@ -22,4 +22,5 @@
   + 質問情報削除
 - 動作
   + check_uuidを実行
-  + 削除対象の質問情報のdeletedをtrueにする
+  + 削除対象の質問情報を削除する
+  + DletedQuestionに削除した質問情報のIDを登録する
