@@ -1,5 +1,7 @@
 ## Androidクライアント用コントローラ一覧
-- [[Users]]
+- [[Answers]]
+- [[Events]]
 - [[Information(Controller)]]
-- [[Questions]]
 - [[Narukos]]
+- [[Question]]
+- [[Users]]

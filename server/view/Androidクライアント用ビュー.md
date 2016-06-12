@@ -8,5 +8,6 @@
 質問情報取得|questions/index.json.jbuilder|/questions.json|questions#index
 質問情報登録|questions/create.json.jbuilder|/questions.json|questions#create
 質問情報削除|questins/destroy.json.jbuilder|/questions.json|questions#destroy
+回答情報取得|answers/index.json.jbuilder|/answers.json|answers#index
 鳴子情報取得|narukos/index.json.jbuilder|/naruko.json|narukos#index
 鳴子情報登録|narukos/create.json.jbuilder|/naruko.json|narukos#create

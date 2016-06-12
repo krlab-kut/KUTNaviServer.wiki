@@ -1,4 +1,4 @@
-## admins/informationコントローラ
+## admin/informationコントローラ
 
 ### アクション
 
