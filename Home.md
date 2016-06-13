@@ -21,9 +21,9 @@
     1. [[管理ユーザ用ビュー]]
   5. [[コントローラ]]
     1. 管理ユーザ用
-      1. [[admins_Indexes]]
-      2. [[admins_Information]]
-      3. [[admins_Sessions]]
+      1. [[admin_Indexes]]
+      2. [[admin_Information]]
+      3. [[admin_Sessions]]
     2. Androidクライアント用
       1. [[Indexes]]
       2. [[Information(Controller)]]
