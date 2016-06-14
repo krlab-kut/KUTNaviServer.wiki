@@ -26,7 +26,7 @@
       2. [[admin_Events]]
       3. [[admin_Indexes]]
       4. [[admin_Information]]
-      5. [[admin_Question]]
+      5. [[admin_Questions]]
       6. [[Indexes]]
     2. Androidクライアント用
       1. [[Information(Controller)]]
