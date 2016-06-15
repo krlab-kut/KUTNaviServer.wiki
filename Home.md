@@ -29,6 +29,7 @@
       5. [[admin_Questions]]
       6. [[Indexes]]
     2. Androidクライアント用
+      1. [[Answer]]
       1. [[Information(Controller)]]
       2. [[Narukos]]
       3. [[Questions]]
